@@ -2,7 +2,7 @@
 
 ## Project Description
 
-### Page 1 of 3 — Introduction, Purpose, and Users
+# Introduction, Purpose, and Users
 
 The Hospital Laboratory Management System is an information system designed to
 support the administrative and laboratory work involved in handling patient
@@ -47,7 +47,7 @@ invoices. Access to screens and actions is limited according to a user's role.
 For example, the mobile application's navigation is role-filtered, while the
 backend separately checks authorization for API actions.
 
-### Page 2 of 3 — System Design and Main Workflows
+### System Design and Main Workflows
 
 The project uses a client-server design with three main parts. The website is
 built with PHP and HTML/CSS and communicates with MySQL through PDO. The mobile
@@ -97,7 +97,7 @@ time of cancellation. Completed or already-cancelled orders cannot be
 cancelled again. These workflow states provide a simple way to track progress
 from order creation through specimen handling and result authorization.
 
-### Page 3 of 3 — Security, Benefits, Limitations, and Conclusion
+### Security, Benefits, Limitations, and Conclusion
 
 The project includes basic security practices suitable for an academic
 prototype. User passwords are stored as password hashes rather than plain text.
