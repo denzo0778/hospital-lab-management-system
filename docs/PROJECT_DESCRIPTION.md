@@ -2,7 +2,7 @@
 
 ## Project Description
 
-# Introduction, Purpose, and Users
+# Introduction, Purpose, and Users                                                 
 
 The Hospital Laboratory Management System is an information system designed to
 support the administrative and laboratory work involved in handling patient
