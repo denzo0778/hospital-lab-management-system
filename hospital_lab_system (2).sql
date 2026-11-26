@@ -21,7 +21,7 @@ SET time_zone = "+00:00";
 -- Database: `hospital_lab_system`
 --
 
--- --------------------------------------------------------
+-- ----------------------------------------------------
 
 --
 -- Table structure for table `audit_logs`
