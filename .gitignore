@@ -1,0 +1,31 @@
+# Dependencies and generated output
+node_modules/
+**/node_modules/
+**/.expo/
+**/dist/
+**/dist-test/
+**/build/
+**/.gradle/
+**/local.properties
+**/secrets.properties
+**/*.jks
+**/*.keystore
+**/.idea/
+.vscode/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+server/logs/
+*.log
+
+# Local database exports and dumps may contain personal data
+*.sql
+!database/upgrade_hospital_lab_features.sql
+
+# Local project structure notes are outdated
+/structure_of _project.txt

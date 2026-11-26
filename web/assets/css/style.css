@@ -1,0 +1,241 @@
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 100vh;
+    background: #2c3e50;
+    color: white;
+    padding-top: 20px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.sidebar-header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.sidebar-header h3 {
+    margin: 0;
+    font-weight: 700;
+}
+
+.sidebar-logo {
+    display: block;
+    width: 76px;
+    height: 58px;
+    margin: 0 auto 10px;
+    border-radius: 6px;
+    object-fit: contain;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.sidebar-menu li {
+    padding: 12px 20px;
+    margin: 5px 10px;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.sidebar-menu li:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.sidebar-menu li.active {
+    background: #667eea;
+}
+
+.sidebar-menu li a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sidebar-menu li a i {
+    width: 20px;
+    text-align: center;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.site-footer {
+    margin-left: 250px;
+    padding: 34px 32px 18px;
+    background: #162936;
+    color: #b9cbd2;
+    border-top: 4px solid #22a6a1;
+}
+
+.site-footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 44px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-footer-brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.site-footer-mark {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #22a6a1;
+    color: #fff;
+    font-size: 18px;
+}
+
+.site-footer h5 {
+    margin: 0 0 6px;
+    color: #fff;
+    font-size: 20px;
+}
+
+.site-footer h6 {
+    margin: 2px 0 14px;
+    color: #fff;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.site-footer p,
+.site-footer a,
+.site-footer span {
+    font-size: 14px;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer a {
+    display: block;
+    color: #d8e7eb;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.site-footer a:hover {
+    color: #63ddd3;
+}
+
+.site-footer-contact span,
+.site-footer-location p {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.site-footer i {
+    width: 20px;
+    color: #63ddd3;
+}
+
+.site-footer .map-button {
+    display: inline-block;
+    padding: 9px 13px;
+    border: 1px solid #63ddd3;
+    border-radius: 5px;
+    color: #63ddd3;
+    font-weight: 600;
+}
+
+.site-footer .map-button:hover {
+    background: #63ddd3;
+    color: #162936;
+}
+
+.site-footer .map-fallback {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+.site-footer-bottom {
+    max-width: 1200px;
+    margin: 20px auto 0;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 13px;
+    text-align: center;
+}
+
+.site-footer-bottom span {
+    padding: 0 6px;
+    color: #63ddd3;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 70px;
+    }
+    .sidebar-header h3 {
+        display: none;
+    }
+    .sidebar-menu li a span {
+        display: none;
+    }
+    .main-content {
+        margin-left: 70px;
+    }
+    .site-footer {
+        margin-left: 70px;
+        padding: 24px 16px 14px;
+    }
+    .site-footer-content {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .site-footer .map-fallback {
+        margin-left: 4px;
+    }
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.badge-pending {
+    background: #ffc107;
+    color: #333;
+}
+
+.badge-completed {
+    background: #28a745;
+    color: white;
+}
+
+.badge-in-progress {
+    background: #17a2b8;
+    color: white;
+}
+
+.badge-cancelled {
+    background: #dc3545;
+    color: white;
+}
