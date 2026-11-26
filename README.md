@@ -5,7 +5,7 @@ orders, samples, results, verification, invoices, and staff workflows. Both
 clients use a shared MySQL database; the mobile app communicates with the PHP
 API.
 
-## Requirements
+## Requirements  
 
 - XAMPP with Apache, PHP, and MySQL/MariaDB
 - Node.js and npm for the Expo mobile app
