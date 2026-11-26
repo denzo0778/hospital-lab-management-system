@@ -194,7 +194,7 @@ class Auth {
             logError('Token validation error', ['error' => $e->getMessage()]);
             return false;
         }
-    }
+    }          
     
     public function getUserByToken($token) {
         try {
