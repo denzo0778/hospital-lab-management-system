@@ -19,7 +19,7 @@ if (!$input) {
 if ($method === 'GET') {
     $input = array_merge($input, $_GET);
 }
-
+      
 switch ($action) {
     case 'login':
         if ($method !== 'POST') {
