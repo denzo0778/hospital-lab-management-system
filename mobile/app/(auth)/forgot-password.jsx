@@ -9,7 +9,7 @@ export default function ForgotPasswordScreen() {
   const [email, setEmail] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const backgroundImage = require('../../assets/images/hospital1.jpg');
-
+                                                  
   const handleSubmit = async () => {
     if (!validateEmail(email)) {
       Alert.alert('Error', 'Please enter a valid email address');
