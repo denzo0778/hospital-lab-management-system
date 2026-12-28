@@ -1,4 +1,6 @@
 # Hospital Laboratory Management System
+##MUGANYIZI ROBINAH
+24/U/4892/GIM
 
 ## Project Description
 
